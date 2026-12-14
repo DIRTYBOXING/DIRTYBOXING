@@ -1,11 +1,14 @@
-# DIRTYBOXING
+# Heath Ewart
 
-Australian builder. Fight Central · BULLY Youth · Adventya · SAGE · HotJocks.
+Dad, developer, builder, founder in Queensland, Australia.
 
-Open-source build guards in [dfc-open](https://github.com/DIRTYBOXING/dfc-open) — each guard exists because the bug it prevents shipped to production once.
+AI didn't hack for me. It helped change my life.
 
-Safety apps stay private. The guards, lessons and tooling that can be shared safely, I share.
+Building Australian safety and community platforms: Fight Central, SAGE/BULLY Youth, Adventya, and TAGSHIELD (codename).
 
-**Sponsor the work:** https://github.com/sponsors/DIRTYBOXING
+Proof first, honest limits, coffee not a coffin. No gambling sponsors, ever. No fake promises.
 
-No gambling sponsors, ever. No fake promises. Prove it works.
+Most safety/product repos stay private while legal and pilot proof finishes. The guards, lessons and tooling that can be shared safely are public in [dfc-open](https://github.com/DIRTYBOXING/dfc-open) — each guard exists because the bug it prevents shipped to production once.
+
+- Fight Central: https://fightcentral.com.au
+- Sponsor the work: https://github.com/sponsors/DIRTYBOXING
