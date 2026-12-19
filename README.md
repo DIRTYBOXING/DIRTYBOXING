@@ -12,3 +12,5 @@ Most safety/product repos stay private while legal and pilot proof finishes. The
 
 - Fight Central: https://fightcentral.com.au
 - Sponsor the work: https://github.com/sponsors/DIRTYBOXING
+
+2027 technology year: Fight Central promoting HFC I humanoid combat, future is here, proof first.
